@@ -1,4 +1,3 @@
-
 <script setup lang="ts">
 withDefaults(defineProps<{ label?: string; size?: number }>(), { label: '', size: 84 })
 

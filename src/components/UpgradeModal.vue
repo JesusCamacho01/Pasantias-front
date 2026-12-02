@@ -9,12 +9,12 @@ interface LimitDetail {
   limit?: number
 }
 
-012const PAYMENT_INFO = {
-  bank: 'Mercantil',
-  bankCode: '0115',
-  ci: '31544532',
-  phone: '04122665517',
-  phoneIntl: '584122665517',
+const PAYMENT_INFO = {
+  bank: 'Banesco',
+  bankCode: '0134',
+  ci: '31366298',
+  phone: '0426-2498651',
+  phoneIntl: '584262498651',
 }
 
 const { requesting, error, requestUpgrade } = useSubscription()
@@ -40,7 +40,7 @@ function close() {
 
 function onLimitReached(e: Event) {
   detail.value = (e as CustomEvent<LimitDetail>).detail || {}
-  copyFeedback sent.value = false
+  sent.value = false
   isOpen.value = true
 }
 
@@ -75,7 +75,7 @@ function onCaptureChange(e: Event) {
 
 function whatsappMessage(): string {
   return (
-    `¡Hola Jesús! 👋 Te envío mi pago para activar el Plan Pro.\n` +
+    `¡Hola Edgar! 👋 Te envío mi pago para activar el Plan Pro.\n` +
     `Monto: $${amount.value || '3'}\n` +
     `Referencia: ${reference.value || '—'}\n` +
     `Cédula: ${PAYMENT_INFO.ci}\n` +
@@ -145,7 +145,7 @@ onUnmounted(() => {
               </svg>
             </div>
 
-            <h2 class="text-lg font-semibold text-text">¡Bríndale un tostón a Jesús! 🥐</h2>
+            <h2 class="text-lg font-semibold text-text">¡Bríndale un tostón a Edgar! 🥐</h2>
             <p v-if="!sent" class="text-sm text-text-secondary mt-2">
               {{ detail?.message || 'Alcanzaste tu límite diario del plan Gratis.' }}
             </p>

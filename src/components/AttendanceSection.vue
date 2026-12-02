@@ -83,7 +83,7 @@ async function handleExport() {
       new CustomEvent('upgrade-offer', {
         detail: {
           message:
-            'La exportación del control de asistencia está disponible en el plan Pro. Actívalo para exportar tus asistencias!',
+            'La exportación del control de asistencia está disponible en el plan Pro. ¡Bríndale un tostón a Edgar y actívalo para exportar tus asistencias!',
         },
       })
     )
